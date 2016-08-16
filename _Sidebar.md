@@ -5,5 +5,5 @@
 * [Three Charts](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/Three-Charts)
 * [Second Morning Exercise](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/Second-Morning-Exercise)
 * [Data Notes](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/Data-Notes)
-* [UI/UX Designs and Images](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/UI-UX-Designs-and-Images)
+* [UI UX Designs and Notes](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/UI-UX-Designs-and-Notes)
 
