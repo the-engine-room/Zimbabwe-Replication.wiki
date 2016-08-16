@@ -1,13 +1,7 @@
-[[[https://hsfnamibia.files.wordpress.com/2016/03/ippr-logo1.jpg|alt="IPPR Logo"|height=210px|width=210px]]](http://www.ippr.org.na/)  
-##[Live Website](http://www.transparentoil.org/)  
+[[[http://rlv.zcache.ca/zimbabwe_flag_in_a_glass_square_square_sticker-rff86ab621b0f4ff09c1ee96715b228e7_v9i40_8byvr_324.jpg|alt="IPPR Logo"|height=210px|width=210px]]](http://www.ippr.org.na/)  
+##[Live Website](http://www.zimbabwe.transparentoil.org/)  
 ##Documentation
 * [[Home]]
-* [User Stories](https://github.com/namibmap/IPPR/wiki/User-Stories)
-* [Data Model](https://github.com/namibmap/IPPR/wiki/Data-Model)
-* [Tour of Code](https://github.com/namibmap/IPPR/wiki/Tour-of-Code)
-* [Example SQL](https://github.com/namibmap/IPPR/wiki/Example-SQL-Queries)
-* [New Volunteers](https://github.com/namibmap/IPPR/wiki/New Volunteers)
-* [[Glossary]]  
+* [Three Charts](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/Three-Charts)
+* [Second Morning Exercise](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/Second-Morning-Exercise)
 
---
-##[Download Databases](https://github.com/namibmap/IPPR/wiki/Download-Databases)
