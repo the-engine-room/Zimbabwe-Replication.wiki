@@ -4,4 +4,5 @@
 * [[Home]]
 * [Three Charts](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/Three-Charts)
 * [Second Morning Exercise](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/Second-Morning-Exercise)
+* [Data Notes](https://github.com/the-engine-room/Zimbabwe-Replication/wiki/Data-Notes)
 
