@@ -1,0 +1,8 @@
+- Goal: Mineral resources must benefit all citizens
+- Expected Outcome: 
+    - Better transparency, participation, and accountability in the management of mineral resources
+    - Indicators:
+        - Number of hits
+        - User feedback from data user stories
+        - Specific demands for change - data driven advocacy
+        - Responsiveness of mini companies and government
