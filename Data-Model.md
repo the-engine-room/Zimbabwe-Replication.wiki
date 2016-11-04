@@ -1,5 +1,3 @@
-# Data Model notes by Lesedi
-
 [Data Model Spreadsheet](https://docs.google.com/spreadsheets/d/1BaWYI17NpzQIsXeZSf3GFm1bhq-BDG8XM7Uht7aRMV0/edit?usp=sharing)
 
 
