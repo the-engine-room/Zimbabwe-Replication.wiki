@@ -1,1 +1,1 @@
-Project and Wiki currently under development. Check the sidebar for pages of notes from conversations and exercises.
+Pachena is an online platform that seeks to make mining industry data in Zimbabwe accessible and more easily understood by various stakeholders. The goal of this platform is to enable the optimal use of this platform within Zimbabwe's mineral resource governance programming.
